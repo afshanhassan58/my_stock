@@ -90,3 +90,4 @@ Feel free to use, modify, and distribute it for personal or commercial purposes.
 
 See the [LICENSE](LICENSE) file for full license text.
 
+gitg
